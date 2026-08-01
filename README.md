@@ -15,7 +15,7 @@ A student from India, learning technology step by step currently exploring AI, c
 Notes, experiments, and projects as I grow a running log of the process, not just the results.
 
 ## 📫 Connect
-- X (Twitter) — 
+- X (Twitter) — Merajsheikh_444
 
 ---
 **Learn Build Repeat**
